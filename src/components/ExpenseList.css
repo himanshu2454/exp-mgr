@@ -1,0 +1,191 @@
+.expense-list {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.expense-list.empty {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  color: #999;
+}
+
+.expense-list.empty p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.total-section {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  color: white;
+  text-align: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.total-section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.total-amount {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.expenses-container {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.expense-item {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #f0f0f0;
+  position: relative;
+  transition: background-color 0.2s;
+}
+
+.expense-item:hover {
+  background-color: #fafafa;
+}
+
+.expense-item:last-child {
+  border-bottom: none;
+}
+
+.expense-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.expense-info {
+  flex: 1;
+}
+
+.expense-info h4 {
+  margin: 0 0 0.25rem 0;
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.expense-date {
+  margin: 0;
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.expense-amount {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #4CAF50;
+  padding-left: 1rem;
+  text-align: right;
+  min-width: 80px;
+}
+
+.expense-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: flex-start;
+  margin-right: 2rem;
+}
+
+.category-badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  background-color: #e3f2fd;
+  color: #1565c0;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag-badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  background-color: #f3e5f5;
+  color: #6a1b9a;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.btn-delete {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-delete:hover {
+  background-color: #ef5350;
+  color: white;
+  transform: scale(1.1);
+}
+
+.btn-delete:active {
+  transform: scale(0.95);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .expense-item {
+    padding: 0.75rem 1rem;
+  }
+
+  .expense-main {
+    margin-bottom: 0.5rem;
+  }
+
+  .expense-amount {
+    min-width: 70px;
+    padding-left: 0.5rem;
+  }
+
+  .expense-meta {
+    margin-right: 2.5rem;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+  }
+
+  .category-badge,
+  .tag-badge {
+    padding: 0.2rem 0.4rem;
+    font-size: 0.65rem;
+  }
+
+  .total-amount {
+    font-size: 1.6rem;
+  }
+
+  .expenses-container {
+    max-height: 400px;
+  }
+}
